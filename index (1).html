@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore useful home gadgets at SRR Home Gadgets.">
+  <title>SRR Home Gadgets</title>
+  <style>
+    :root { --navy:#14213d; --orange:#fca311; --light:#f6f7fb; --ink:#222; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:Arial, sans-serif; color:var(--ink); background:var(--light); line-height:1.6; }
+    header { background:var(--navy); color:white; padding:18px 7%; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    header h1 { margin:0; font-size:1.45rem; }
+    nav a { color:white; text-decoration:none; margin-left:18px; }
+    .hero { padding:70px 7%; background:linear-gradient(120deg,#14213d,#29466f); color:white; }
+    .hero h2 { max-width:650px; margin:0 0 12px; font-size:clamp(2rem,5vw,3.2rem); line-height:1.15; }
+    .hero p { max-width:560px; color:#e6eaf2; }
+    .button { display:inline-block; margin-top:14px; background:var(--orange); color:#14213d; padding:11px 20px; border-radius:7px; text-decoration:none; font-weight:bold; }
+    main { padding:42px 7%; }
+    .section-title { text-align:center; margin:0 0 8px; }
+    .intro { text-align:center; color:#5c6470; margin:0 auto 28px; max-width:620px; }
+    .products { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:20px; }
+    .card { background:white; border-radius:12px; padding:20px; box-shadow:0 5px 18px #14213d12; }
+    .product-icon { height:115px; display:grid; place-items:center; background:#eef2f8; border-radius:9px; font-size:3.5rem; }
+    .card h3 { margin:14px 0 5px; }
+    .card p { color:#5c6470; margin:0; }
+    .about { background:white; border-radius:12px; padding:26px; margin-top:42px; }
+    footer { background:var(--navy); color:#e6eaf2; text-align:center; padding:22px 7%; }
+    footer p { margin:5px; }
+    @media (max-width:600px) { header { display:block; } nav { margin-top:10px; } nav a { margin:0 12px 0 0; } .hero { padding-top:48px; padding-bottom:48px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SRR Home Gadgets</h1>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Smart gadgets for everyday living</h2>
+    <p>Welcome to SRR Home Gadgets. Discover handy ideas and useful gadgets that can make your home life easier.</p>
+    <a class="button" href="#products">Explore products</a>
+  </section>
+
+  <main>
+    <section id="products">
+      <h2 class="section-title">Our Products</h2>
+      <p class="intro">Add your real product photos, names, prices and descriptions here.</p>
+      <div class="products">
+        <article class="card">
+          <div class="product-icon" aria-hidden="true">💡</div>
+          <h3>Smart Lighting</h3>
+          <p>Useful lighting ideas for your home.</p>
+        </article>
+        <article class="card">
+          <div class="product-icon" aria-hidden="true">🍳</div>
+          <h3>Kitchen Gadgets</h3>
+          <p>Handy tools for everyday kitchen tasks.</p>
+        </article>
+        <article class="card">
+          <div class="product-icon" aria-hidden="true">🧹</div>
+          <h3>Cleaning Gadgets</h3>
+          <p>Practical helpers for home cleaning.</p>
+        </article>
+        <article class="card">
+          <div class="product-icon" aria-hidden="true">🔌</div>
+          <h3>Home Accessories</h3>
+          <p>Useful accessories for your living space.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About SRR Home Gadgets</h2>
+      <p>SRR Home Gadgets is a home-gadgets website project. Use this section to add your shop story, location and the services you provide.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <h2>Contact Us</h2>
+    <p>Add your business phone number, email address and location here.</p>
+    <p>&copy; 2026 SRR Home Gadgets. All rights reserved.</p>
+  </footer>
+</body>
+</html>
